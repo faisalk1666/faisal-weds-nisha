@@ -1,0 +1,5 @@
+Place your soulful instrumental / Sufi track here as `ambient.mp3`
+(or change `audio.src` in src/config/weddingConfig.ts).
+
+If the file is missing, the site automatically plays a gentle
+synthesized Maqam Hijaz ambience so the experience still works.

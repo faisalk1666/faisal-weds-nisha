@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+  body {
+    @apply bg-ivory font-sans text-ink antialiased;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    @apply bg-gold/30 text-emerald-900;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-transparent;
+  }
+}
+
+@layer components {
+  .text-gold-gradient {
+    background-image: linear-gradient(100deg, #9c7a3c 0%, #e8d5a3 22%, #c9a45c 40%, #f4ead0 55%, #c9a45c 72%, #9c7a3c 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .btn-gold {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-7 py-3 text-[0.72rem] font-medium uppercase tracking-[0.24em] text-emerald-950 transition-transform duration-300 active:scale-[0.97];
+    background-image: linear-gradient(110deg, #b08d4a, #e8d5a3 45%, #c9a45c 60%, #9c7a3c);
+    background-size: 200% auto;
+    box-shadow: 0 10px 30px -12px rgba(201, 164, 92, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  }
+  .btn-gold:hover {
+    background-position: right center;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-[0.68rem] font-medium uppercase tracking-[0.2em] transition-colors duration-300 active:scale-[0.97];
+  }
+  .card-luxe {
+    @apply relative rounded-[1.75rem] border border-gold/30 bg-white/70 shadow-[0_20px_60px_-30px_rgba(11,46,38,0.35)] backdrop-blur-sm;
+  }
+  .field {
+    @apply w-full rounded-xl border border-gold/30 bg-white/80 px-4 py-3 text-[0.95rem] text-ink placeholder:text-ink/40 transition focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/30;
+  }
+  .label {
+    @apply mb-2 block text-[0.66rem] font-medium uppercase tracking-[0.22em] text-emerald-800/80;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-shimmer,
+  .animate-spin-slow,
+  .animate-floaty {
+    animation: none !important;
+  }
+}

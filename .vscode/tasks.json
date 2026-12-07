@@ -1,0 +1,42 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build",
+			"type": "shell",
+			"command": "npm run build",
+			"group": "build"
+		},
+		{
+			"label": "dev",
+			"type": "shell",
+			"command": "npx vite",
+			"isBackground": true
+		},
+		{
+			"label": "remove-unused",
+			"type": "shell",
+			"command": "Remove-Item src\\components\\Rsvp.tsx, src\\components\\DuaWall.tsx, src\\hooks\\useLocalStorage.ts, src\\lib\\calendar.ts, src\\config\\weddingConfig.ts"
+		},
+		{
+			"label": "remove-rewrites",
+			"type": "shell",
+			"command": "Remove-Item src\\components\\Countdown.tsx, src\\components\\Events.tsx, src\\components\\Footer.tsx"
+		},
+		{
+			"label": "check-deploy-tools",
+			"type": "shell",
+			"command": "git --version; gh --version; gh auth status; npx --no-install vercel --version; git config user.name; git config user.email"
+		},
+		{
+			"label": "git-push",
+			"type": "shell",
+			"command": "git init -b main; git add -A; git status --short; git commit -m \"Faisal & Nisha wedding invitation\" -m \"Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\"; git remote add origin https://github.com/faisalk1666/faisal-weds-nisha.git; git push -u origin main"
+		},
+		{
+			"label": "git-push-2",
+			"type": "shell",
+			"command": "git init -b main; git add -A; git status --short; git commit -F c:\\Users\\Faisal.Khan\\.copilot\\session-state\\845e540b-19bc-4881-a27d-bf90e22175dc\\files\\commitmsg.txt; git remote add origin https://github.com/faisalk1666/faisal-weds-nisha.git; git push -u origin main"
+		}
+	]
+}

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import type { DressColor, EventTheme, PreWeddingEvent, WeddingEvent } from '../config/weddingConfig';
 import { weddingConfig } from '../config/weddingConfig';
-import { dayNum, formatDate, hijriDate, monthYear, weekday } from '../lib/dates';
+import { dayNum, formatDate, monthYear, weekday } from '../lib/dates';
 import { EightPointStar, GeometricPattern } from './ui/Ornaments';
 import { Reveal } from './ui/Reveal';
 import { SectionHeading } from './ui/SectionHeading';
@@ -100,8 +100,7 @@ function EventCard({ ev, index }: { ev: WeddingEvent; index: number }) {
           <p className={`font-display text-5xl font-medium leading-none ${t.accent}`}>{dayNum(ev.start)}</p>
           <div className="min-w-0">
             <p className="font-display text-lg text-ink">{weekday(ev.start)}</p>
-            <p className="text-xs uppercase tracking-[0.18em] text-ink/60">{monthYear(ev.start)}</p>
-            <p className="mt-0.5 text-xs text-gold-dark">{hijriDate(ev.start)}</p>
+            <p className="text-xs uppercase tracking-[0.18em] text-ink/60">{monthYear(ev.start)}</p>
           </div>
         </div>
 

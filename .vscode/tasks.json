@@ -52,6 +52,16 @@
 			"label": "build-push",
 			"type": "shell",
 			"command": "npm run build; if ($?) { git add -A; git commit -F c:\\Users\\Faisal.Khan\\.copilot\\session-state\\845e540b-19bc-4881-a27d-bf90e22175dc\\files\\commitmsg2.txt; git push }"
+		},
+		{
+			"label": "wait-deploy",
+			"type": "shell",
+			"command": "for ($i=0; $i -lt 12; $i++) { Start-Sleep 15; $h = (Invoke-WebRequest -UseBasicParsing https://faisal-weds-nishaa.vercel.app/).Content; if ($h -match 'index-28_LcKm5') { Write-Output LIVE-NEW; break } else { Write-Output waiting } }"
+		},
+		{
+			"label": "build-push-3",
+			"type": "shell",
+			"command": "npm run build; if ($?) { git add -A; git commit -F c:\\Users\\Faisal.Khan\\.copilot\\session-state\\845e540b-19bc-4881-a27d-bf90e22175dc\\files\\commitmsg3.txt; git push; Remove-Item c:\\Users\\Faisal.Khan\\.copilot\\session-state\\845e540b-19bc-4881-a27d-bf90e22175dc\\files\\commitmsg*.txt }"
 		}
 	]
 }

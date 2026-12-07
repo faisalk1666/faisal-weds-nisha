@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import { weddingConfig } from '../config/weddingConfig';
-import { hijriDate } from '../lib/dates';
 import { ArchFrame, GeometricPattern, Medallion, OrnamentDivider } from './ui/Ornaments';
 
 const rise = (delay: number) => ({
@@ -15,8 +14,7 @@ export function Hero({ revealed }: { revealed: boolean }) {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
   const yBg = useTransform(scrollYProgress, [0, 1], ['0%', '25%']);
   const fade = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
-  const { couple, verses, dateRangeLabel, meta, countdownTarget } = weddingConfig;
-  const hijri = hijriDate(countdownTarget);
+  const { couple, verses, dateRangeLabel, meta } = weddingConfig;
 
   return (
     <section
@@ -59,8 +57,7 @@ export function Hero({ revealed }: { revealed: boolean }) {
                   </span>
                 </h1>
                 <OrnamentDivider className="mt-6 text-gold/70" />
-                <p className="mt-4 font-display text-xl text-ivory sm:text-2xl">{dateRangeLabel}</p>
-                {hijri && <p className="mt-1 text-[0.7rem] uppercase tracking-[0.2em] text-gold-light/70">{hijri}</p>}
+                <p className="mt-4 font-display text-xl text-ivory sm:text-2xl">{dateRangeLabel}</p>
                 <p className="mt-3 text-[0.7rem] uppercase tracking-[0.28em] text-ivory/60">{meta.city}</p>
               </div>
             </div>

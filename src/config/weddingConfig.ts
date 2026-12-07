@@ -171,6 +171,13 @@ export const weddingConfig = {
     synthFallback: true,
   },
 
+  share: {
+    /** Public URL of the invitation, used for share links and the QR code. */
+    siteUrl: 'https://faisal-weds-nishaa.vercel.app',
+    message:
+      'Assalamu Alaikum! With the blessings of Allah, you are warmly invited to the wedding of Faisal & Nisha — 18, 19 & 20 January 2027. View the invitation:',
+  },
+
   contacts: [
     {
       name: 'Faisal',

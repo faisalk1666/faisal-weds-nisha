@@ -44,15 +44,17 @@ function PreWeddingCard({ ev }: { ev: PreWeddingEvent }) {
     >
       <div className={`relative overflow-hidden bg-gradient-to-br ${preThemes[ev.theme]} px-4 py-4 text-ivory`}>
         <GeometricPattern color="#FFF8E1" opacity={0.3} size={40} />
-        <p
-          lang="ur"
-          dir="rtl"
-          className="pointer-events-none absolute -bottom-2 right-2 font-arabic text-4xl leading-none text-ivory/30"
-          aria-hidden="true"
-        >
-          {ev.nativeName}
-        </p>
-        <h3 className="relative font-display text-2xl font-medium sm:text-3xl">{ev.name}</h3>
+        <div className="relative flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+          <h3 className="min-w-0 font-display text-2xl font-medium leading-tight sm:text-3xl">{ev.name}</h3>
+          <span
+            lang="ur"
+            dir="rtl"
+            className="shrink-0 font-arabic text-lg leading-[1.2] text-ivory/85 sm:text-2xl"
+            aria-hidden="true"
+          >
+            {ev.nativeName}
+          </span>
+        </div>
       </div>
       <div className="px-4 pb-4 pt-3">
         <div className="flex items-baseline gap-2 border-b border-gold/20 pb-3">

@@ -7,6 +7,7 @@ import { Events } from './components/Events';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
 import { MusicToggle } from './components/MusicToggle';
+import { Share } from './components/Share';
 import { useAmbientAudio } from './hooks/useAmbientAudio';
 
 export default function App() {
@@ -40,6 +41,7 @@ export default function App() {
         <Blessing />
         <Events />
         <Countdown />
+        <Share />
         <Footer />
       </main>
 

@@ -37,6 +37,21 @@
 			"label": "git-push-2",
 			"type": "shell",
 			"command": "git init -b main; git add -A; git status --short; git commit -F c:\\Users\\Faisal.Khan\\.copilot\\session-state\\845e540b-19bc-4881-a27d-bf90e22175dc\\files\\commitmsg.txt; git remote add origin https://github.com/faisalk1666/faisal-weds-nisha.git; git push -u origin main"
+		},
+		{
+			"label": "install-qrcode",
+			"type": "shell",
+			"command": "npm install qrcode; npm install -D @types/qrcode"
+		},
+		{
+			"label": "install-qr",
+			"type": "shell",
+			"command": "npm install qrcode.react --no-fund --no-audit"
+		},
+		{
+			"label": "build-push",
+			"type": "shell",
+			"command": "npm run build; if ($?) { git add -A; git commit -F c:\\Users\\Faisal.Khan\\.copilot\\session-state\\845e540b-19bc-4881-a27d-bf90e22175dc\\files\\commitmsg2.txt; git push }"
 		}
 	]
 }
